@@ -1,0 +1,3 @@
+# Python dependencies for playlist downloader
+yt-dlp
+pydub
